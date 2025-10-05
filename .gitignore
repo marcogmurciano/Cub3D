@@ -1,0 +1,28 @@
+# Compiled objects
+*.o
+*.a
+*.so
+
+# Executables
+cub3D
+
+# Build artifacts
+*.d
+
+# Documentation archives
+*.zip
+Docs.zip
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# minilibx build
+minilibx-linux/*.o
